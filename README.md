@@ -5,6 +5,8 @@ prototype wallet. Semua angka saldo, stake, tier, dan riwayat dibaca langsung da
 
 > Token uji coba tidak memiliki nilai dan tidak dapat diperjualbelikan. Aplikasi ini hanya untuk testnet.
 
+Ingin ikut mengembangkan, misalnya versi web untuk iPhone? Baca dulu [Panduan Kontributor](docs/PANDUAN-KONTRIBUTOR.md).
+
 ## Fitur
 
 | Fitur | Status |
@@ -26,7 +28,7 @@ Yang sengaja **tidak** ada (sesuai whitepaper): harga Rupiah, tombol "Cairkan", 
 ## Struktur
 
 ```text
-src/config.ts         alamat kontrak testnet, RPC, nama tier, durasi stake, MASTER_WALLET
+src/config.ts         alamat kontrak testnet, RPC, nama tier, durasi stake, MASTER_WALLETS
 src/abi.ts            ABI token & StakingTier (diambil dari tmp-project/out)
 src/lib/vault.ts      kunci privat terenkripsi AES-GCM (PBKDF2 300.000 iterasi dari PIN), disimpan di HP
 src/lib/chain.ts      baca data (multicall), kirim, stake (permit), tarik, pesan error berbahasa Indonesia
